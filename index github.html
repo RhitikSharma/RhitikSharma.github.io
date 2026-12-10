@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rhitik Sharma, Technical Project Manager</title>
+<meta name="claude:search" content="Portfolio of Rhitik Sharma, a technical project manager in a PMO who began as a MERN developer. The page is laid out like a project status report, with a results table, a Gantt chart of his career, the tools and automations he built, and certifications.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+/* Plan: the page is a status report about Rhitik. One sheet of paper on a grey desk, left aligned.
+   The Gantt chart of his career is the single standout; everything else is quiet text and one plain table.
+   Single light theme by choice, like a printed report. */
+:root{--desk:#dfe4ea;--sheet:#ffffff;--ink:#1b2430;--soft:#5a6675;--rule:#cfd6de;--blue:#1d4ed8;--blue-pale:#dbe5fb;--grey-bar:#8d99a8;--green:#1c7c4a;
+--head:'Familjen Grotesk','Helvetica Neue',Arial,sans-serif;--text:'Source Serif 4',Georgia,serif;color-scheme:light}
+*{box-sizing:border-box}
+html{background:var(--desk)}
+body{margin:0;background:var(--desk);color:var(--ink);font:400 18px/1.65 var(--text);-webkit-text-size-adjust:100%}
+a{color:var(--blue);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+h1,h2,h3{font-family:var(--head);margin:0;text-wrap:balance;color:var(--ink)}
+p{margin:0 0 1em}
+.sheet{max-width:820px;margin:32px auto;background:var(--sheet);padding:56px 56px 64px;box-shadow:0 1px 0 rgba(0,0,0,.06),0 12px 40px -18px rgba(20,30,45,.35)}
+@media (max-width:700px){.sheet{margin:0;padding:32px 20px 48px;box-shadow:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="sheet">
+
+<style>
+.top h1{font-size:clamp(40px,7vw,64px);font-weight:700;letter-spacing:-.025em;line-height:1.02}
+.top .role{font:500 22px/1.3 var(--head);color:var(--soft);margin:10px 0 28px}
+.facts{display:grid;grid-template-columns:max-content 1fr;border-top:2px solid var(--ink);margin:0;font-size:16px}
+.facts dt,.facts dd{padding:9px 0;border-bottom:1px solid var(--rule);margin:0}
+.facts dt{font:600 15px var(--head);padding-right:28px;color:var(--soft)}
+.status{display:inline-flex;align-items:center;gap:8px;font-weight:600}
+.status i{width:11px;height:11px;border-radius:50%;background:var(--green);display:inline-block}
+</style>
+<header class="top">
+  <h1>Rhitik Sharma</h1>
+  <p class="role">Technical project manager, PMO</p>
+  <dl class="facts">
+    <dt>Current role</dt><dd>Junior Project Manager, PMO at SourceFuse Technologies, Mohali</dd>
+    <dt>Background</dt><dd>MERN stack developer at Fortec Web Solutions, 2024 to 2025</dd>
+    <dt>Reporting period</dt><dd>November 2025 to present</dd>
+    <dt>Overall status</dt><dd><span class="status"><i aria-hidden="true"></i>Green. Open to Technical Product Project Manager roles.</span></dd>
+  </dl>
+</header>
+
+<style>
+.sec{margin-top:52px}
+.sec h2{font-size:26px;font-weight:700;letter-spacing:-.01em;margin-bottom:14px}
+.sec h3{font-size:19px;font-weight:600;margin:26px 0 4px}
+.sec p.small{font-size:16px;color:var(--soft)}
+</style>
+<section class="sec" id="summary">
+  <h2>Summary</h2>
+  <p>I run delivery governance for more than 15 client projects at once, across AWS cloud, data engineering, managed services and staff augmentation. My job is to know where every project stands and to raise the problem while there is still time to fix it.</p>
+  <p>I started as a developer, so I can read a Jira ticket the way an engineer does, and I write status reports the way a client wants to read them. When a report takes too long to produce by hand, I script it.</p>
+</section>
+
+<style>
+.res{width:100%;border-collapse:collapse;font-size:16px}
+.res th{font:600 15px var(--head);text-align:left;padding:8px 14px 8px 0;border-bottom:2px solid var(--ink);color:var(--soft)}
+.res td{padding:14px 14px 14px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.res td:first-child{font-family:var(--head);font-weight:600;width:28%}
+.res td:nth-child(2){font-family:var(--head);font-weight:700;color:var(--blue);width:22%}
+@media (max-width:700px){.res,.res tbody,.res tr,.res td{display:block;width:auto!important}.res thead{display:none}.res tr{padding:12px 0;border-bottom:1px solid var(--rule)}.res td{border:0;padding:2px 0}}
+</style>
+<section class="sec" id="results">
+  <h2>Results so far</h2>
+  <table class="res">
+    <thead><tr><th>Measure</th><th>Result</th><th>What I did</th></tr></thead>
+    <tbody>
+      <tr><td>Report preparation time</td><td>Down 60%</td><td>Standardised the DSR, WSR and Sprint report templates in Confluence using JQL. Ten Project Managers now use them.</td></tr>
+      <tr><td>Reporting gaps</td><td>70% closed in 4 weeks</td><td>Built a Google Apps Script tracker that flags missing project information and audit gaps.</td></tr>
+      <tr><td>Projects tracked</td><td>15 and counting</td><td>Milestones, ETAs and RAG status across Managed Services, AWS Cloud Infrastructure and Staff Augmentation.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<style>
+.gantt{margin-top:6px;overflow-x:auto;padding-bottom:6px}
+.g{min-width:640px;display:grid;grid-template-columns:150px repeat(26,1fr);position:relative;font-family:var(--head);font-size:14px}
+.g .yr{grid-row:1;border-bottom:2px solid var(--ink);padding:0 0 6px 4px;font-weight:700;color:var(--ink);border-left:1px solid var(--rule)}
+.g .lab{padding:14px 12px 14px 0;font-weight:600;line-height:1.25;border-bottom:1px solid var(--rule);display:flex;flex-direction:column;justify-content:center}
+.g .lab small{font:400 13px var(--head);color:var(--soft)}
+.g .cell{border-bottom:1px solid var(--rule);border-left:1px solid #e8ecf1}
+.g .bar{align-self:center;height:30px;border-radius:3px;color:#fff;font-weight:600;font-size:13px;padding:0 10px;display:flex;align-items:center;white-space:nowrap;z-index:1}
+.g .bar.dev{background:var(--grey-bar)}
+.g .bar.pm{background:var(--blue)}
+.g .mile{align-self:center;justify-self:center;width:14px;height:14px;background:var(--ink);transform:rotate(45deg);z-index:1}
+.g .mtext{align-self:center;font-weight:600;font-size:13px;padding-left:4px;z-index:1;white-space:nowrap}
+.g .today{grid-row:1 / span 4;grid-column:27;border-right:2px solid #c2410c;z-index:2;pointer-events:none;margin-right:6px}
+.g .todaylab{grid-row:1;grid-column:22 / 27;justify-self:end;align-self:start;font-weight:700;color:#c2410c;font-size:13px;padding-right:12px;margin-top:22px}
+</style>
+<section class="sec" id="timeline">
+  <h2>Career timeline</h2>
+  <p class="small">November 2024 to December 2026, one column per month.</p>
+  <div class="gantt"><div class="g" role="img" aria-label="Gantt chart. MERN developer from November 2024 to April 2025. Junior Project Manager in the PMO from November 2025 to now. Atlassian certificate in March 2026.">
+    <div class="yr" style="grid-column:2 / span 2">2024</div>
+    <div class="yr" style="grid-column:4 / span 12">2025</div>
+    <div class="yr" style="grid-column:16 / span 12">2026</div>
+
+    <div class="lab" style="grid-row:2">Developer<small>Fortec Web Solutions</small></div>
+    <div class="cell" style="grid-row:2;grid-column:2 / span 26"></div>
+    <div class="bar dev" style="grid-row:2;grid-column:2 / span 6">MERN stack</div>
+
+    <div class="lab" style="grid-row:3">Project manager<small>SourceFuse, PMO</small></div>
+    <div class="cell" style="grid-row:3;grid-column:2 / span 26"></div>
+    <div class="bar pm" style="grid-row:3;grid-column:14 / span 14">Junior PM, 15+ projects</div>
+
+    <div class="lab" style="grid-row:4">Certification<small>Atlassian</small></div>
+    <div class="cell" style="grid-row:4;grid-column:2 / span 26"></div>
+    <div class="mile" style="grid-row:4;grid-column:18"></div>
+    <div class="mtext" style="grid-row:4;grid-column:19 / span 8">Agile Project Management, March 2026</div>
+
+    <div class="today" style="grid-column:27"></div>
+    <div class="todaylab">Today</div>
+  </div></div>
+</section>
+
+<style>
+.item{padding:18px 0;border-bottom:1px solid var(--rule)}
+.item:first-of-type{border-top:2px solid var(--ink)}
+.item h3{margin:0 0 4px}
+.item p{margin:0;font-size:17px}
+.item .t{font:400 15px var(--head);color:var(--soft);margin-top:6px}
+</style>
+<section class="sec" id="built">
+  <h2>Things I built</h2>
+  <div class="item"><h3>PMO Weekly Update and Audit Tracker</h3><p>Flags missing project information and audit gaps, then scores them so the PMO knows which project to chase first.</p><p class="t">Google Apps Script, Google Sheets</p></div>
+  <div class="item"><h3>L10 Data Formatter</h3><p>A web app that formats L10 reporting data from Google Sheets with rule-based and AI-assisted formatting. It shows a preview and waits for review before any change is applied.</p><p class="t">Google Apps Script</p></div>
+  <div class="item"><h3>Jira and Confluence reporting</h3><p>Reusable report templates and Jira data extraction for project and portfolio dashboards. I also supported the Jira API integration that automates executive reporting and feeds the PMO dashboards.</p><p class="t">Jira, JQL, Confluence, Jira API</p></div>
+  <div class="item"><h3>PMO Intelligence Dashboard</h3><p>I contributed to a single view of project health, milestones and reporting status for leadership.</p><p class="t">Dashboards, RAG reporting</p></div>
+</section>
+
+<section class="sec" id="week">
+  <h2>What a normal week looks like</h2>
+  <p>I chase Project and Account Managers until reporting gaps are closed. I keep RAID logs (risks, assumptions, issues, dependencies) for every Amber and Red project and escalate blockers to the right team before they reach a delivery date. I prepare the decks for kick-offs, governance calls and AWS MAP Assess sessions, and I follow every action item to closure.</p>
+  <p>I also review Jira user stories and acceptance criteria in Kanban workflows to confirm requirements are written down and testable, and I track resource leaves, resignations and risks for staff augmentation.</p>
+  <h3>Client work</h3>
+  <p><strong>Wilson James.</strong> AWS MAP migration: PMO governance, milestone tracking and status reporting.<br>
+  <strong>Aira.</strong> Data engineering: milestone delivery and technical requirements.<br>
+  <strong>Repfabric.</strong> Discovery: sprint planning, scope definition and stakeholder alignment.</p>
+</section>
+
+<section class="sec" id="tools">
+  <h2>Tools and methods</h2>
+  <p><strong>Project and PMO.</strong> Planning and scheduling, milestone and ETA tracking, RAID logs, RAG reporting, risk escalation, project audits, stakeholder management, Agile, Scrum and Kanban.</p>
+  <p><strong>Tools.</strong> Jira, Confluence, Smartsheet, Salesforce, Google Sheets, Google Apps Script, Gantt charts, MS Office, Google Workspace.</p>
+  <p><strong>Technical.</strong> SDLC, REST APIs, system integration, JavaScript, Node.js, Express.js, React.js, MongoDB, HTML and CSS.</p>
+</section>
+
+<style>
+.cert{margin:0;padding-left:20px}.cert li{margin-bottom:4px}
+.edu{font-size:17px}
+</style>
+<section class="sec" id="certs">
+  <h2>Certifications and education</h2>
+  <ul class="cert">
+    <li><strong>Atlassian Agile Project Management Professional Certificate</strong>, March 2026</li>
+    <li>Project Management Foundations</li>
+    <li>Agile Foundations and Scrum Basics</li>
+    <li>Agile Project Management with Jira Cloud, parts 1 to 3</li>
+    <li>Jira and Confluence Integrations</li>
+    <li>Learning Gantt Charts</li>
+  </ul>
+  <p class="edu" style="margin-top:14px">Diploma in Computer Science, Rayat Bahra University, 2024.</p>
+</section>
+
+<style>
+.contact{margin-top:56px;padding-top:20px;border-top:2px solid var(--ink)}
+.contact h2{font-size:26px;margin-bottom:10px}
+.contact p{margin:0 0 4px}
+</style>
+<section class="contact" id="contact">
+  <h2>Contact</h2>
+  <p>Email: rhitik.sharma28@gmail.com</p>
+  <p>LinkedIn: <a href="https://www.linkedin.com/in/rhitik-sharma-505340359" target="_blank" rel="noopener">linkedin.com/in/rhitik-sharma-505340359</a></p>
+</section>
+
+</main>
+</body>
+</html>
